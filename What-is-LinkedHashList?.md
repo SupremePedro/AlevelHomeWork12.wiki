@@ -8,9 +8,10 @@ HashSet is unordered and unsorted Set.
 LinkedHashSet is the ordered version of HashSet.
 
 The only difference between HashSet and LinkedHashSet is that:
-LinkedHashSet maintains the insertion order.
+**LinkedHashSet maintains the insertion order.**
 
 When we iterate through a HashSet, the order is unpredictable while it is predictable in case of LinkedHashSet.
 
 The reason for how LinkedHashSet maintains insertion order is that:
 The underlying used data structure is Doubly-Linked-List.
+
